@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>quickcharge_monitoring.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>buildNumber</key>
+			<string>1</string>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>1ECAC96151EAACC727F86CE05190BDC88171BF24</string>
+				<key>dateExpires</key>
+				<string>17/10/26</string>
+				<key>type</key>
+				<string>Cloud Managed iOS Distribution</string>
+			</dict>
+			<key>embeddedBinaries</key>
+			<array>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>buildNumber</key>
+					<string>1.0</string>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>1ECAC96151EAACC727F86CE05190BDC88171BF24</string>
+						<key>dateExpires</key>
+						<string>17/10/26</string>
+						<key>type</key>
+						<string>Cloud Managed iOS Distribution</string>
+					</dict>
+					<key>name</key>
+					<string>App.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>4B2G3ANRH4</string>
+						<key>name</key>
+						<string>Med America, Inc</string>
+					</dict>
+					<key>versionNumber</key>
+					<string>1.0</string>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>buildNumber</key>
+					<string>1.0</string>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>1ECAC96151EAACC727F86CE05190BDC88171BF24</string>
+						<key>dateExpires</key>
+						<string>17/10/26</string>
+						<key>type</key>
+						<string>Cloud Managed iOS Distribution</string>
+					</dict>
+					<key>name</key>
+					<string>Flutter.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>4B2G3ANRH4</string>
+						<key>name</key>
+						<string>Med America, Inc</string>
+					</dict>
+					<key>versionNumber</key>
+					<string>1.0</string>
+				</dict>
+			</array>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>4B2G3ANRH4.com.vituity.quickchargeMonitoring</string>
+				<key>com.apple.developer.team-identifier</key>
+				<string>4B2G3ANRH4</string>
+				<key>get-task-allow</key>
+				<false/>
+			</dict>
+			<key>name</key>
+			<string>Runner.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>da43d9c2-1d7c-4629-9980-99238feb8807</string>
+				<key>dateExpires</key>
+				<string>17/10/26</string>
+				<key>name</key>
+				<string>iOS Team Inhouse Provisioning Profile: com.vituity.quickchargeMonitoring</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>4B2G3ANRH4</string>
+				<key>name</key>
+				<string>Med America, Inc</string>
+			</dict>
+			<key>versionNumber</key>
+			<string>1.0.0</string>
+		</dict>
+	</array>
+</dict>
+</plist>
